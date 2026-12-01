@@ -1,4 +1,4 @@
-# Update: 2026-11-30 19:18
+# Update: 2026-12-01 19:27
 allow-lan: true
 dns:
   enable: true
@@ -18,32 +18,6 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
-- name: xx|14f5|puddincat07@Telegram
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  port: 20028
-  server: sclass-b1.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: '@DeltaKroneckerGithub_3021_IPV...'
-  network: ws
-  port: 443
-  server: 172.64.145.93
-  servername: guanwang.awsno.com
-  skip-cert-verify: true
-  sni: guanwang.awsno.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: '防范境外势力渗透 #11'
@@ -134,70 +108,45 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: '🇨🇦[www.v2nodes.com] trojan-CA-... #6'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.152
-  type: trojan
-- name: '🇨🇦[www.v2nodes.com] trojan-CA-... #7'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.74
-  type: trojan
-- name: '🇨🇦[www.v2nodes.com] trojan-CA-... #8'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 216.152.147.79
-  skip-cert-verify: false
-  sni: blog.connectingpeoplewithgreatjobs.com
-  type: trojan
-- name: '🇨🇭[www.v2nodes.com] trojan-CH-... #3'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 208.69.78.158
-  type: trojan
-- name: '🏳[www.v2nodes.com] trojan- #3'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 193.108.119.78
-  type: trojan
-- name: '🏳[www.v2nodes.com] trojan- #1 #2'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.118.203
-  type: trojan
-- name: '🇪🇸[www.v2nodes.com] trojan-ES-... #2'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.118.244
-  type: trojan
-- name: '🇲🇾[www.v2nodes.com] trojan-MY-... #2'
+- name: '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: '🇳🇱[www.v2nodes.com] trojan-NL-... #4'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.127.225
-  sni: cdn.indyourperfectremotetechjobfromthecomfortofhome.com
-  type: trojan
-- name: '🇳🇱[www.v2nodes.com] trojan-NL-... #5'
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  port: 443
-  server: 66.163.127.215
-  type: trojan
-- name: '🇨🇳 CN_192 #1 #1'
-  password: 2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8
-  port: 20172
-  server: sclass-01.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #3 #1'
+  name: 🇭🇰HK_1|4.1MB/s
+  network: ws
+  port: '16622'
+  server: m.cnmjin.net
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  ws-opts:
+    headers:
+      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    path: /
+  xudp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    method: GET
+    path:
+    - /3x
+  name: '🇺🇸 美国 | USA #10 #1'
+  network: http
+  port: 52080
+  server: 107.172.18.132
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #1 #2'
   network: ws
   port: 44867
   server: 47.244.120.197
@@ -210,22 +159,82 @@ proxies:
     headers:
       Host: 47.244.120.197
     path: /arki
-- name: '🇯🇵 日本 | JPN #1 #2'
-  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
-  port: 20072
-  server: sclass-c2.catcat321.com
+- name: '🇸🇬 新加坡 | SGP 2 #1'
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
   skip-cert-verify: true
-  sni: sg.catxstar.com
+  sni: jiangjc.pages.dev
   type: trojan
   udp: true
-- name: '🇯🇵 日本 | JPN #2 #2'
-  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-  port: 20200
-  server: sclass-c2.catcat321.com
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #1 #2'
+  network: http
+  port: 23567
+  server: 172.245.106.236
   skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
+  tls: false
+  type: vmess
   udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #9 #1'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /QQqun-737805443
+  name: '🇺🇸 美国 | USA #11 #1'
+  network: http
+  port: 1288
+  server: 107.175.76.215
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
+- name: '🇸🇬 新加坡 | SGP #2 #1'
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  type: trojan
 - alterId: 0
   cipher: auto
   name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
@@ -258,7 +267,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: 🇺🇸_US_美国_IPV4 (5)
+  name: 🇺🇸_US_美国_IPV4 (8)
   network: ws
   port: 443
   server: 104.18.42.163
@@ -271,101 +280,251 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- name: '🇨🇭[www.v2nodes.com] trojan-CH-... #2'
+- alterId: 0
+  cipher: auto
+  name: '@DeltaKroneckerGithub_3021_IPV...'
+  network: ws
+  port: 443
+  server: 172.64.145.93
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  tls: true
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
+  network: ws
+  port: 443
+  server: 172.67.190.164
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  tls: true
+  type: vmess
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- name: 🇨🇦[www.v2nodes.com] trojan-CA-...
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   port: 443
-  server: 208.69.78.33
-  sni: courses.yourultimateprofessionalcareerhub.com
+  server: 216.152.147.152
   type: trojan
-- name: '🇨🇳 CN_78 #1'
-  password: 82a1c880-a864-4966-9cdd-d606ef82a83b
-  port: 20171
-  server: sclass-01.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
+- name: '🇨🇦[www.v2nodes.com] trojan-CA-... #1'
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 216.152.147.74
   type: trojan
-  udp: true
-- name: '🇨🇳 CN_79 #1'
-  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
-  port: 20041
-  server: sclass-01.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 193.108.119.78
   type: trojan
-  udp: true
-- name: '🇨🇳 CN_81 #1'
-  password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
-  port: 20058
-  server: sclass-01.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
+- name: 🇪🇸[www.v2nodes.com] trojan-ES-...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 66.163.118.203
   type: trojan
-  udp: true
-- name: '🇯🇵 日本 | JPN #1 #1'
-  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-  port: 20017
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
+- name: 🇳🇱[www.v2nodes.com] trojan-NL-...
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 66.163.127.225
+  sni: cdn.indyourperfectremotetechjobfromthecomfortofhome.com
   type: trojan
-  udp: true
-- name: '🇯🇵 日本 | JPN #2 #1'
-  password: 086d7ac4-72c9-46e6-bd40-c925715ceb88
-  port: 20094
-  server: qlql-a.catcat321.com
-  skip-cert-verify: true
-  sni: us.catxstar.com
+- name: '🇳🇱[www.v2nodes.com] trojan-NL-... #1'
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  port: 443
+  server: 66.163.127.215
   type: trojan
-  udp: true
-- name: '🇯🇵 日本 | JPN #3'
-  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-  port: 20022
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- name: '🇯🇵 日本 | JPN #4'
-  password: 0e3d37e3-222a-4e2f-a15b-6bf9b5a9ea5c
-  port: 20199
-  server: qlql-a.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- alterId: 0
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
-  http-opts:
+  name: '🇩🇪 德国 | DEU #4'
+  network: ws
+  port: 443
+  server: avgobeat.org
+  servername: avgobeat.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
     headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #5'
-  network: http
-  port: 23567
-  server: 172.245.106.236
+      Host: avgobeat.org
+    path: /linkvws
+- alpn:
+  - h2
+  grpc-opts:
+    grpc-service-name: trgrpc
+  name: 🇩🇪 德国 | DEU 16
+  network: grpc
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  port: 8228
+  server: msl-fl-100.marshonet.store
   skip-cert-verify: true
-  tls: false
-  type: vmess
+  sni: msl-fl-100.marshonet.store
+  type: trojan
   udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
 - alterId: 0
   cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /3x
-  name: '🇺🇸 美国 | USA #7'
-  network: http
-  port: 52080
-  server: 107.172.18.132
+  name: '🇭🇰 香港 | HKG #1 #1'
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- name: '🇯🇵 日本 | JPN #1'
+  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
+  port: 20096
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: '🇯🇵 日本 | JPN #2'
+  password: 2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8
+  port: 20034
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: 🇺🇸 美国 | USA 7
+  network: ws
+  password: '123456'
+  port: 2096
+  server: 104.18.35.86
+  skip-cert-verify: true
+  sni: 321dfbc6.uir-9i6.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 321dfbc6.uir-9i6.pages.dev
+    path: /
+- name: '🇩🇪 德国 | DEU #16'
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  port: 8228
+  server: msl-fl-100.marshonet.store
+  skip-cert-verify: true
+  sni: msl-fl-100.marshonet.store
+  type: trojan
+- name: '🇺🇸 美国 | USA #7'
+  password: '123456'
+  port: 2096
+  server: 104.18.35.86
+  skip-cert-verify: true
+  sni: 321dfbc6.uir-9i6.pages.dev
+  type: trojan
+- name: 🇨🇳 CN_177
+  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
+  port: 20103
+  server: sclass-01.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG 4
+  network: ws
+  port: 443
+  server: tobago-companion-toolbox-hansen.trycloudflare.com
+  servername: tobago-companion-toolbox-hansen.trycloudflare.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: tobago-companion-toolbox-hansen.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG 5
+  network: ws
+  port: 23026
+  server: 47.244.120.197
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  ws-opts:
+    headers:
+      Host: 47.244.120.197
+    path: /arki
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港 | HKG 6
+  network: ws
+  port: 36703
+  server: 47.244.120.197
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  ws-opts:
+    path: /arki
+- alpn:
+  - http/1.1
+  name: 🇳🇱 荷兰 | NLD
+  network: ws
+  password: QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ
+  port: 2087
+  server: gta.xelviro.ir
+  skip-cert-verify: true
+  sni: gtavi.xelviro.ir
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: gtavi.xelviro.ir
+    path: /wss
+- alterId: '1'
+  cipher: auto
+  name: 🇯🇵JP_1|4.7MB/s
+  network: tcp
+  port: '28788'
+  server: wo6ah0f-g06.jp06-jz-vm0.entry.fr0528.art
+  servername: wo6ah0f-g06.jp06-jz-vm0.entry.fr0528.art
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: a3b5a6fc-0b92-3b66-beda-eb2a49361a21
+  xudp: true
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: vpn-status
+  name: 🇳🇱NL_4|1.7MB/s
+  network: grpc
+  password: 2825c5db-45a2-4ee1-a6d7-122ab188e6f8
+  port: '20455'
+  server: 84.32.185.8
+  skip-cert-verify: false
+  sni: w-mebel.pro
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇯🇵JP-45.76.202.45-072
