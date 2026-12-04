@@ -1,4 +1,4 @@
-# Update: 2026-12-03 22:52
+# Update: 2026-12-04 15:55
 allow-lan: true
 dns:
   enable: true
@@ -108,7 +108,7 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: '🇨🇦[www.v2nodes.com] trojan-CA-... #2'
+- name: '🏳[www.v2nodes.com] trojan- #2 #1'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -120,7 +120,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: '🏳[www.v2nodes.com] trojan- #2'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   network: ws
   password: '123456'
   port: 2096
@@ -144,115 +144,75 @@ proxies:
   skip-cert-verify: true
   sni: msl-fl-100.marshonet.store
   type: trojan
-- name: '🇲🇾[www.v2nodes.com] trojan-MY-... #2'
+- name: '🏳[www.v2nodes.com] trojan- #1 #1'
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: 🇺🇸US_3|2.9MB/s
-  network: ws
-  password: 19877587-ed94-4033-88cd-4ac50a5e8718
-  port: 443
-  server: 104.18.153.182
-  skip-cert-verify: false
-  sni: dimskiee.biz.id
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/40.0.2214.115 Safari/537.36
-    path: /WangCai-8
-- alpn:
-  - http/1.1
-  name: 🇳🇱NL_19|1.3MB/s
-  network: ws
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: 443
-  server: 104.21.79.17
-  skip-cert-verify: false
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J710F Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/62.0.3202.84 Mobile Safari/537.36
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- alpn:
-  - ''
-  alterId: 0
+- alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU 7 #2'
-  port: 36467
-  server: 65.109.184.160
+  name: 🇩🇪 德国 | DEU 7
+  port: 5390
+  server: 94.182.145.114
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #3 #2'
+  name: '🇭🇰 香港 | HKG #2'
   network: ws
-  port: 443
-  server: maintained-therefore-publications-transport.trycloudflare.com
-  servername: maintained-therefore-publications-transport.trycloudflare.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: maintained-therefore-publications-transport.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #6 #2'
-  network: ws
-  port: 44867
+  port: 23026
   server: 47.244.120.197
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
   ws-opts:
     headers:
       Host: 47.244.120.197
     path: /arki
-- name: '🇮🇳 印度 | IND #1 #2'
-  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
-  port: 20034
-  server: sclass-c2.catcat321.com
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #23'
+  network: ws
+  port: 36703
+  server: 47.244.120.197
   skip-cert-verify: true
-  sni: hk.catxstar.com
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  ws-opts:
+    path: /arki
+- name: '🇸🇬 新加坡 | SGP #3'
+  password: Z5lvhmLqSc
+  port: 48994
+  server: 173.234.15.84
+  skip-cert-verify: true
+  sni: m.microsoft.com
   type: trojan
   udp: true
 - alterId: 0
   cipher: auto
-  http-opts:
-    method: GET
-    path:
-    - /
-  name: '🇺🇸 美国 | USA #11 #2'
-  network: http
-  port: 44441
-  server: 192.220.47.85
-  skip-cert-verify: true
+  name: '🇩🇪 德国 | DEU #7'
+  network: tcp
+  port: 5390
+  server: 94.182.145.114
   tls: false
   type: vmess
-  uuid: de4e0335-2a3b-4006-d746-c939fa85fdc3
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #7 #2'
-  network: tcp
-  port: 36467
-  server: 65.109.184.160
+  name: '🇺🇸 美国 | USA #6'
+  network: none
+  port: 47116
+  server: 43.173.67.42
   tls: false
   type: vmess
-  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
+  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
 - alterId: 0
   cipher: auto
   name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
@@ -313,118 +273,96 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- name: 🇨🇳 CN_45
-  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-  port: 20114
-  server: sclass-01.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
-- alterId: 0
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
-  name: 🇭🇰 香港 | HKG 2
-  network: ws
-  port: 23026
-  server: 47.244.120.197
+  name: '🇩🇪 德国 | DEU 7 #1'
+  port: 36467
+  server: 65.109.184.160
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-  ws-opts:
-    headers:
-      Host: 47.244.120.197
-    path: /arki
+  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
 - alterId: 0
   cipher: auto
-  name: 🇭🇰 香港 | HKG 3
-  network: ws
-  port: 36703
-  server: 47.244.120.197
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  ws-opts:
-    path: /arki
-- alterId: 0
-  cipher: auto
-  name: 🇭🇰 香港 | HKG 4
+  name: '🇭🇰 香港 | HKG #3 #1'
   network: ws
   port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  server: maintained-therefore-publications-transport.trycloudflare.com
+  servername: maintained-therefore-publications-transport.trycloudflare.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
   ws-opts:
     headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
-- name: 🇯🇵 日本 | JPN
-  password: 086d7ac4-72c9-46e6-bd40-c925715ceb88
-  port: 20082
-  server: qlql-b.catcat321.com
+      Host: maintained-therefore-publications-transport.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #13'
+  network: ws
+  port: 44867
+  server: 47.244.120.197
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  ws-opts:
+    headers:
+      Host: 47.244.120.197
+    path: /arki
+- name: '🇮🇳 印度 | IND #1'
+  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
+  port: 20034
+  server: sclass-c2.catcat321.com
   skip-cert-verify: true
   sni: hk.catxstar.com
   type: trojan
   udp: true
-- name: 🇸🇬 新加坡 | SGP
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
-  skip-cert-verify: true
-  sni: m.microsoft.com
-  type: trojan
-  udp: true
-- name: 🇸🇬 新加坡 | SGP 2
-  password: Z5lvhmLqSc
-  port: 48994
-  server: matrix.phonicsindia.mobi
-  skip-cert-verify: true
-  sni: m.microsoft.com
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
   http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
     method: GET
     path:
-    - /x
-  name: ProxyPool | 🇺🇸 美国 | USA 5
+    - /
+  name: '🇺🇸 美国 | USA #11'
   network: http
-  port: 23567
-  server: 172.245.106.236
+  port: 44441
+  server: 192.220.47.85
   skip-cert-verify: true
   tls: false
   type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  uuid: de4e0335-2a3b-4006-d746-c939fa85fdc3
 - alterId: 0
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: 🇺🇸 美国 | USA 6
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
+  name: '🇩🇪 德国 | DEU #7 #1'
+  network: tcp
+  port: 36467
+  server: 65.109.184.160
   tls: false
   type: vmess
+  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #21'
+  network: ws
+  port: 443
+  server: continent-urw-caribbean-respective.trycloudflare.com
+  servername: continent-urw-caribbean-respective.trycloudflare.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: continent-urw-caribbean-respective.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
 - alterId: 0
   cipher: auto
   name: 🇯🇵JP-45.76.202.45-072
