@@ -1,4 +1,4 @@
-# Update: 2026-12-04 15:55
+# Update: 2026-12-05 00:36
 allow-lan: true
 dns:
   enable: true
@@ -18,6 +18,14 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
+- name: xx|14f5|puddincat07@Telegram
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  port: 20028
+  server: sclass-b1.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   name: '防范境外势力渗透 #11'
@@ -108,7 +116,7 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: '🏳[www.v2nodes.com] trojan- #2 #1'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #3'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -120,7 +128,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #4'
   network: ws
   password: '123456'
   port: 2096
@@ -132,26 +140,14 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- alpn:
-  - h2
-  grpc-opts:
-    grpc-service-name: trgrpc
-  name: '🇫🇮[www.v2nodes.com] trojan-FI-... #2'
-  network: grpc
-  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
-  port: 8228
-  server: msl-fl-100.marshonet.store
-  skip-cert-verify: true
-  sni: msl-fl-100.marshonet.store
-  type: trojan
-- name: '🏳[www.v2nodes.com] trojan- #1 #1'
+- name: '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
 - alterId: 0
   cipher: auto
-  name: 🇩🇪 德国 | DEU 7
+  name: '🇩🇪 德国 | DEU 6 #2'
   port: 5390
   server: 94.182.145.114
   skip-cert-verify: true
@@ -159,9 +155,43 @@ proxies:
   type: vmess
   udp: true
   uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #1 #1'
+  network: ws
+  port: 16645
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇬🇧 英国 | GBR #2 #1'
+  network: ws
+  port: 16645
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #2'
+  name: '🇭🇰 香港 | HKG #2 #2'
   network: ws
   port: 23026
   server: 47.244.120.197
@@ -176,134 +206,7 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #23'
-  network: ws
-  port: 36703
-  server: 47.244.120.197
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  ws-opts:
-    path: /arki
-- name: '🇸🇬 新加坡 | SGP #3'
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
-  skip-cert-verify: true
-  sni: m.microsoft.com
-  type: trojan
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #7'
-  network: tcp
-  port: 5390
-  server: 94.182.145.114
-  tls: false
-  type: vmess
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #6'
-  network: none
-  port: 47116
-  server: 43.173.67.42
-  tls: false
-  type: vmess
-  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
-  network: ws
-  port: 443
-  server: www.shopify.com
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  tls: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  network: ws
-  port: 443
-  server: 188.114.99.137
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  tls: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸_US_美国_IPV4 (6)
-  network: ws
-  port: 443
-  server: 104.18.42.163
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  tls: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: '@DeltaKroneckerGithub_3021_IPV...'
-  network: ws
-  port: 443
-  server: 172.64.145.93
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  tls: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU 7 #1'
-  port: 36467
-  server: 65.109.184.160
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #3 #1'
-  network: ws
-  port: 443
-  server: maintained-therefore-publications-transport.trycloudflare.com
-  servername: maintained-therefore-publications-transport.trycloudflare.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: maintained-therefore-publications-transport.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #13'
+  name: '🇭🇰 香港 | HKG #3 #2'
   network: ws
   port: 44867
   server: 47.244.120.197
@@ -316,37 +219,184 @@ proxies:
     headers:
       Host: 47.244.120.197
     path: /arki
-- name: '🇮🇳 印度 | IND #1'
-  password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
-  port: 20034
-  server: sclass-c2.catcat321.com
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #4 #2'
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
+  tls: true
+  type: vmess
   udp: true
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #5 #2'
+  network: ws
+  port: 16622
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #6 #2'
+  network: ws
+  port: 16632
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #7 #2'
+  network: ws
+  port: 16622
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: '🇮🇹 意大利 | ITA 12 #1'
+  port: 5389
+  server: dashboard.greenstore.top
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇹🇼 🇨🇳 台湾 | TWN #1 #1'
+  network: ws
+  port: 16616
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
 - alterId: 0
   cipher: auto
   http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
     method: GET
     path:
-    - /
-  name: '🇺🇸 美国 | USA #11'
+    - /x
+  name: '🇺🇸 美国 | USA #5 #2'
   network: http
-  port: 44441
-  server: 192.220.47.85
+  port: 23567
+  server: 172.245.106.236
   skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: de4e0335-2a3b-4006-d746-c939fa85fdc3
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #7 #1'
-  network: tcp
-  port: 36467
-  server: 65.109.184.160
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #6 #2'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
   tls: false
   type: vmess
-  uuid: 4960b687-db9f-4a25-96dd-1ced88214c34
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #7 #2'
+  network: ws
+  port: 443
+  server: US032010.westmgreen.com
+  servername: US032010.westmgreen.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 9fbdc725-5523-457c-a6f6-923073237162
+  ws-opts:
+    headers:
+      Host: US032010.westmgreen.com
+    path: /wes
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #6 #1'
+  network: tcp
+  port: 5390
+  server: 94.182.145.114
+  tls: false
+  type: vmess
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
+- alterId: 0
+  cipher: auto
+  name: '🇮🇹 意大利 | ITA #12 #1'
+  network: tcp
+  port: 5389
+  server: dashboard.greenstore.top
+  tls: false
+  type: vmess
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
+- alpn:
+  - h2
+  grpc-opts:
+    grpc-service-name: trgrpc
+  name: 🇫🇮[www.v2nodes.com] trojan-FI-...
+  network: grpc
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  port: 8228
+  server: msl-fl-100.marshonet.store
+  skip-cert-verify: true
+  sni: msl-fl-100.marshonet.store
+  type: trojan
 - alterId: 0
   cipher: auto
   name: '🇭🇰 香港 | HKG #21'
@@ -363,6 +413,27 @@ proxies:
     headers:
       Host: continent-urw-caribbean-respective.trycloudflare.com
     path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #23'
+  network: ws
+  port: 36703
+  server: 47.244.120.197
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  ws-opts:
+    path: /arki
+- name: ProxyPool | 🇹🇼 🇨🇳 台湾 | TWN
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  port: 32896
+  server: ddrr1.tube-cat.com
+  skip-cert-verify: true
+  sni: r.kr2.cat.bilibili.com
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇯🇵JP-45.76.202.45-072
