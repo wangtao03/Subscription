@@ -1,4 +1,4 @@
-# Update: 2026-12-05 13:39
+# Update: 2026-12-06 00:45
 allow-lan: true
 dns:
   enable: true
@@ -147,88 +147,46 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #5 #2'
-  network: http
-  port: 23567
-  server: 172.245.106.236
+  name: '🇩🇪 德国 | DEU 9 #2'
+  port: 5382
+  server: dashboard.abdshop.top
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alpn:
-  - ''
-  alterId: '0'
+  uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b
+- alterId: 0
   cipher: auto
-  name: '🇩🇪DE_7|3.3MB/s #2'
+  name: '🇭🇰 香港 | HKG #1 #2'
+  network: ws
+  port: 36703
+  server: 47.244.120.197
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  ws-opts:
+    path: /arki
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港 | HKG #3 #2'
   network: ws
   port: 443
-  server: 204.12.225.226
-  servername: avgobeat.org
-  skip-cert-verify: false
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
-  uuid: ee716238-0808-4db5-a6be-145dab475114
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   ws-opts:
     headers:
-      Host: avgobeat.org
-    path: /linkvws
-  xudp: true
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU 6 #2'
-  port: 5390
-  server: 94.182.145.114
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇬🇧 英国 | GBR #1 #2'
-  network: ws
-  port: 16645
-  server: b3z1a.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇬🇧 英国 | GBR #2 #2'
-  network: ws
-  port: 16645
-  server: r5g9m.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #2 #2'
+  name: '🇭🇰 香港 | HKG #4 #2'
   network: ws
   port: 23026
   server: 47.244.120.197
@@ -243,7 +201,7 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #3 #2'
+  name: '🇭🇰 香港 | HKG #5 #2'
   network: ws
   port: 44867
   server: 47.244.120.197
@@ -256,100 +214,65 @@ proxies:
     headers:
       Host: 47.244.120.197
     path: /arki
+- name: '🇳🇱 荷兰 | NLD 4 #2'
+  network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 443
+  server: 104.21.79.17
+  skip-cert-verify: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+  ws-opts:
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- alpn:
+  - http/1.1
+  name: '🇳🇱 荷兰 | NLD 8 #2'
+  network: ws
+  password: vP!XvZBNdw.e*ddSgmH!
+  port: 2096
+  server: 188.114.96.3
+  skip-cert-verify: true
+  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #4 #2'
+  name: '🇺🇸 美国 | USA #2 #2'
   network: ws
   port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  server: 204.12.225.226
   skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  uuid: ee716238-0808-4db5-a6be-145dab475114
   ws-opts:
     headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #5 #2'
-  network: ws
-  port: 16622
-  server: b3z1a.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #6 #2'
-  network: ws
-  port: 16632
-  server: b3z1a.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇭🇰 香港 | HKG #7 #2'
-  network: ws
-  port: 16622
-  server: r5g9m.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
+      Host: avgobeat.org
+    path: /linkvws
 - alterId: 0
   cipher: auto
-  name: '🇮🇹 意大利 | ITA 12 #2'
-  port: 5389
-  server: dashboard.greenstore.top
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇹🇼 🇨🇳 台湾 | TWN #1 #2'
-  network: ws
-  port: 16616
-  server: r5g9m.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
+  http-opts:
     headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #3 #2'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - alterId: 0
   cipher: auto
   http-opts:
@@ -361,49 +284,36 @@ proxies:
     - /x
   name: '🇺🇸 美国 | USA #6 #2'
   network: http
-  port: 52080
+  port: 23567
   server: 172.245.106.236
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-- alpn:
-  - ''
-  alterId: 0
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #7 #2'
-  network: ws
+  name: '🇩🇪 德国 | DEU #9 #2'
+  network: tcp
+  port: 5382
+  server: dashboard.abdshop.top
+  tls: false
+  type: vmess
+  uuid: d67ae4d2-5cbf-4a27-91a5-442495ba347b
+- name: '🇳🇱 荷兰 | NLD #4 #2'
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 443
-  server: US032010.westmgreen.com
-  servername: US032010.westmgreen.com
+  server: 104.21.79.17
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 9fbdc725-5523-457c-a6f6-923073237162
-  ws-opts:
-    headers:
-      Host: US032010.westmgreen.com
-    path: /wes
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #6 #2'
-  network: tcp
-  port: 5390
-  server: 94.182.145.114
-  tls: false
-  type: vmess
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-- alterId: 0
-  cipher: auto
-  name: '🇮🇹 意大利 | ITA #12 #2'
-  network: tcp
-  port: 5389
-  server: dashboard.greenstore.top
-  tls: false
-  type: vmess
-  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+- name: '🇳🇱 荷兰 | NLD #8 #2'
+  password: vP!XvZBNdw.e*ddSgmH!
+  port: 2096
+  server: 188.114.96.3
+  skip-cert-verify: true
+  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  type: trojan
 - alterId: 0
   cipher: auto
   name: 🇺🇸 机场推荐:dafei.de 美国 26_IPV4
@@ -464,48 +374,11 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 机场推荐:dafei.de 美国 15_IPV4
-  network: ws
-  port: 443
-  server: 172.67.190.164
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  tls: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: 🇩🇪 德国 | DEU 3
-  port: 5382
-  server: dashboard.abdshop.top
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 34e168e5-61d8-4ec5-8331-bfdc76178137
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: 🇮🇷 伊朗 | IRN
-  port: 2087
-  server: fw.amazingworld.cfd
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 7f3829ae-01c3-47f6-a98b-27e892669167
 - alterId: 1
   cipher: auto
-  name: 🇯🇵JP_1|4.6MB/s
+  name: '🇯🇵JP_1|4.6MB/s #1'
   network: tcp
-  port: '21583'
+  port: 21583
   server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
   servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
   skip-cert-verify: false
@@ -514,6 +387,321 @@ proxies:
   udp: true
   uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
   xudp: true
+- name: 🇨🇦 加拿大 | CAN
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 23.227.38.99
+  skip-cert-verify: true
+  sni: uuu-2-8uuu.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: uuu-2-8uuu.ccc3cosmo.top
+    path: /images
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇯🇵 日本 | JPN
+  network: ws
+  port: 443
+  server: JP032006.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: d774e1a6-a606-4ca8-a9f5-ce311bb236e5
+  ws-opts:
+    headers:
+      Host: JP032006.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇯🇵 日本 | JPN 2
+  network: ws
+  port: 443
+  server: JP032011.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 901145de-ec56-4e5c-babd-44ab7a0b633d
+  ws-opts:
+    headers:
+      Host: JP032011.ssgreen.org
+    path: /wes
+- name: 🇲🇾 马来西亚 | MYS
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 3456f1.cloudflare.182682.xyz
+  skip-cert-verify: true
+  sni: 44-ml-2.ccc4vortex.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+    path: /images
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA
+  network: ws
+  port: 443
+  server: US122207.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 003819b5-4c28-42df-a60a-e203f73e7e17
+  ws-opts:
+    headers:
+      Host: US122207.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 2
+  network: ws
+  port: 443
+  server: US032023.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: de1de8a8-9aaa-466c-b2bd-a5d83196f026
+  ws-opts:
+    headers:
+      Host: US032023.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 3
+  network: ws
+  port: 443
+  server: US032014.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 88181a86-1e7d-4103-92f1-7cf459227712
+  ws-opts:
+    headers:
+      Host: US032014.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 4
+  network: ws
+  port: 443
+  server: US122209.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 30308a78-af50-41e5-a26f-3da758a8a72f
+  ws-opts:
+    headers:
+      Host: US122209.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 5
+  network: ws
+  port: 443
+  server: US032024.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 9465821e-3544-4a52-bade-887e5ea5d063
+  ws-opts:
+    headers:
+      Host: US032024.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 6
+  network: ws
+  port: 443
+  server: US032018.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 3fe157eb-6a03-4046-9ce3-3a303cb7c7c9
+  ws-opts:
+    headers:
+      Host: US032018.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 7
+  network: ws
+  port: 443
+  server: US032022.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: a7313b7d-b1d9-4f5b-a212-4fa48a9a2394
+  ws-opts:
+    headers:
+      Host: US032022.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 12
+  network: ws
+  port: 443
+  server: US032022.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 0ce448f4-f43f-4d73-adc3-6ed72fc2b4df
+  ws-opts:
+    headers:
+      Host: US032022.ssgreen.org
+    path: /wes
+- name: 🇺🇸 美国 | USA 13
+  password: qpbw_r_Ykr5EZTGKX3mNZSVTj9liEAL3
+  port: 443
+  server: 186.241.106.5
+  skip-cert-verify: true
+  sni: 186.241.106.5
+  type: trojan
+  udp: true
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 16
+  network: ws
+  port: 443
+  server: US032019.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 92633f33-ccb6-4eba-a277-ff95d04027cb
+  ws-opts:
+    headers:
+      Host: US032019.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 17
+  network: ws
+  port: 443
+  server: US122206.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: eac8a821-f188-4441-bc1c-f01f6be860b0
+  ws-opts:
+    headers:
+      Host: US122206.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 18
+  network: ws
+  port: 443
+  server: US032021.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 918206e7-0429-423a-b36d-6154fb801761
+  ws-opts:
+    headers:
+      Host: US032021.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 19
+  network: ws
+  port: 443
+  server: US032017.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5d43d3cc-044f-448c-b570-618193b17c96
+  ws-opts:
+    headers:
+      Host: US032017.ssgreen.org
+    path: /wes
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 20
+  network: ws
+  port: 443
+  server: US122201.ssgreen.org
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: caf59ea6-b5a1-4881-88e7-d268b6762324
+  ws-opts:
+    headers:
+      Host: US122201.ssgreen.org
+    path: /wes
+- name: 🇬🇧GB_1|1.0MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: eukhost.com
+  skip-cert-verify: true
+  sni: 0o3vr2n5k2.bpuk2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: 0o3vr2n5k2.bpuk2026.top
+    path: /images
+- name: 🇭🇰HK_1|1.1MB/s
+  network: ws
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: 43651efe.cf.877774.xyz
+  skip-cert-verify: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+    path: /images
 - alterId: 0
   cipher: auto
   name: 🇯🇵JP-45.76.202.45-072
