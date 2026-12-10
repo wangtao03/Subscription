@@ -1,57 +1,6 @@
 proxies:
 - alterId: 0
   cipher: auto
-  name: D🔴🇨🇳hos[🐙]_dokng.com_3ebe7ac7
-  network: ws
-  port: 10086
-  server: 39.108.113.127
-  type: vmess
-  uuid: 7875fe17-1cd0-400c-a693-feb163f3b24a
-  ws-opts:
-    path: /
-- country: 🇸🇬SG
-  name: '🇩🇪DE_4|1.2MB/s #1'
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  type: trojan
-  udp: true
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  country: 🇺🇸US
-  h2-opts: {}
-  http-opts: {}
-  name: C🟠🇬🇧hos[🤖💬🎵🎮]_dokng.com_297116...
-  network: ws
-  port: 443
-  server: uk01a.anyco.vip
-  servername: www.bing.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
-  ws-opts:
-    headers:
-      HOST: www.bing.com
-    path: /ccLS/fsldse_192.m3u8
-  x-toolall-mihomo: true
-- alterId: 0
-  name: '🇩🇪[www.v2nodes.com] trojan-DE-... #1'
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  sub_tag: A001-260618
-  tls: true
-  type: trojan
-  udp: true
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
   name: '防范境外势力渗透 #11'
   network: tcp
   port: 80
@@ -140,7 +89,7 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: '🏳[www.v2nodes.com] trojan- #2'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG #2'
   network: ws
   password: '123456'
   port: 2096
@@ -164,7 +113,15 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: '🇲🇾[www.v2nodes.com] trojan-MY-... #3'
+- name: '🇩🇪[www.v2nodes.com] trojan-DE-... #1'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
+- name: '🏳[www.v2nodes.com] trojan- #2'
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
@@ -178,7 +135,7 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- name: 🇭🇰 香港|@ripaojiedian
+- name: 香港|@ripaojiedian
   network: tcp
   password: 9ec9f3de-cb43-418e-9377-22e5e404c784
   port: 27110
@@ -197,9 +154,9 @@ proxies:
       - down-cdn.dingtalk.com
     path:
     - /x
-  name: '🇺🇸US_4|2.5MB/s #1'
+  name: 🇺🇸US_4|2.5MB/s
   network: http
-  port: '23567'
+  port: 23567
   server: 172.245.106.236
   skip-cert-verify: false
   tls: false
@@ -207,11 +164,20 @@ proxies:
   udp: true
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
   xudp: true
+- country: 🇸🇬SG
+  name: 🇩🇪DE_4|1.2MB/s
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  skip-cert-verify: true
+  type: trojan
+  udp: true
+  x-toolall-mihomo: true
 - alpn:
   - ''
   alterId: 0
   cipher: auto
-  name: 🇺🇸 美国 | USA 3
+  name: '🇺🇸 美国 | USA #3'
   network: ws
   port: 443
   server: 204.12.225.226
@@ -225,128 +191,42 @@ proxies:
     headers:
       Host: avgobeat.org
     path: /linkvws
-- name: '🇬🇧[www.v2nodes.com] trojan-GB-... #1'
+- client-fingerprint: firefox
+  name: '🇺🇸US_13|2.6MB/s #1'
   network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
   port: 443
-  server: 77.239.98.161
-  skip-cert-verify: true
-  sni: 0o3vr2n5k2.bpuk2026.top
+  server: us02.node.qixi.best
+  skip-cert-verify: false
+  sni: us02.node.qixi.best
   type: trojan
+  udp: true
   ws-opts:
     headers:
-      Host: 0o3vr2n5k2.bpuk2026.top
-    path: /images
-- name: '🇭🇰[www.v2nodes.com] trojan-HK-... #1'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 43651efe.cf.877774.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.90 Safari/537.36
+    path: /download
+- name: '🇹🇼 🇨🇳 台湾 | TWN #1 #1'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 25476
+  server: ddrr2.tube-cat.com
   skip-cert-verify: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
+  sni: r.KR3.cat.bilibili.com
   type: trojan
-  ws-opts:
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-    path: /images
-- name: '🇲🇾[www.v2nodes.com] trojan-MY-... #2'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 85.237.207.141
-  skip-cert-verify: true
-  sni: 44-ml-2.ccc4vortex.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: 44-ml-2.ccc4vortex.top
-    path: /images
-- name: '🇺🇸[www.v2nodes.com] trojan-US-... #1'
-  network: ws
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  port: 443
-  server: 172.86.126.128
-  skip-cert-verify: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  type: trojan
-  ws-opts:
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-    path: /images
-- name: '🇫🇷 法国 | FRA #1 #1'
-  password: jdKAsg6qEbypIQ7JZv6QAGXZ
-  port: 443
-  server: starlink-fr1.251313.xyz
-  skip-cert-verify: true
-  sni: www.cloudflare.com
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ajv
+  name: 🇪🇪EE_1|2.2MB/s
+  network: grpc
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  port: '443'
+  server: 31.77.138.59
+  skip-cert-verify: false
+  sni: fl.global-cdn.org
   type: trojan
   udp: true
-- name: '🇯🇵 日本 | JPN #1 #1'
-  password: jdKAsg6qEbypIQ7JZv6QAGXZ
-  port: 443
-  server: starlink-jp1.1card.cc
-  skip-cert-verify: true
-  sni: www.cloudflare.com
-  type: trojan
-  udp: true
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵 日本 | JPN 3
-  port: 28785
-  server: 7eha643-g03.jp06-jz-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵 日本 | JPN 4
-  port: 446
-  server: nmhalp3-g03.jp04-1d-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵 日本 | JPN 6
-  port: 21583
-  server: sthgj43-g03.jp01-nn-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵 日本 | JPN 7
-  port: 11775
-  server: newaj43-g03.jp02-e3-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 6fca235b-21ff-31c4-a7af-c97ccefcd79f
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: 🇺🇸 美国 | USA 13
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - alterId: 0
   cipher: auto
   name: 🇯🇵JP-45.76.202.45-072
