@@ -1,4 +1,4 @@
-# Update: 2026-12-14 14:01
+# Update: 2026-12-15 12:22
 allow-lan: true
 dns:
   enable: true
@@ -18,155 +18,6 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
-- name: 🇸🇬 新加坡|@ripaojiedian
-  network: tcp
-  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
-  port: 27200
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  tls: true
-  type: trojan
-  udp: true
-- name: 🇯🇵 日本|@ripaojiedian
-  network: tcp
-  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
-  port: 27160
-  server: f01.fzvip1.com
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  tls: true
-  type: trojan
-  udp: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: '🇺🇸 美国 | USA #23'
-  network: http
-  packet-encoding: xudp
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: true
-  sub_tag: B007-260618
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  x-toolall-mihomo: true
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: U⚪🏳️ukn_dokng.com_18866abf
-  network: ws
-  port: 443
-  server: www.shopify.com
-  servername: guanwang.awsno.com
-  tls: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: C🟠🇹🇭hos[🤖💬🔮🧩]_dokng.com_6834dc...
-  port: 39796
-  server: 43.152.242.198
-  type: vmess
-  uuid: e30edbbd-c5cf-4547-ec6b-4496a7fa643f
-- name: '🇩🇪 德国 | DEU #3 #1'
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  servername: hk.catxstar.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  sub_tag: R002-260618
-  tls: true
-  type: trojan
-  udp: true
-  x-toolall-mihomo: true
-- name: D🔴🇩🇪hos[🤖💬🔮🎵]_dokng.com_5c2585...
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  servername: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  sni: sclass-c2.catcat321.com
-  sub_tag: M003-260806
-  type: trojan
-  udp: true
-  x-toolall-mihomo: true
-- country: 🇸🇬SG
-  name: D🔴🇩🇪hos[🤖💬🔮🧩]_dokng.com_eb6bd5...
-  network: tcp
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  servername: sclass-c2.catcat321.com
-  skip-cert-verify: true
-  tls: true
-  type: trojan
-  udp: true
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: U⚪🏳️ukn_dokng.com_f8fc5b22
-  network: ws
-  port: 443
-  server: 199.181.197.1
-  servername: guanwang.awsno.com
-  tls: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-- alterId: 0
-  cipher: auto
-  name: U⚪🏳️ukn_dokng.com_d2e3450c
-  network: ws
-  port: 443
-  server: 188.114.99.137
-  servername: guanwang.awsno.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-  x-toolall-mihomo: true
-- alterId: 0
-  cipher: auto
-  name: U⚪🏳️ukn_dokng.com_cb341707
-  network: ws
-  port: 443
-  server: 172.64.145.93
-  servername: guanwang.awsno.com
-  tls: true
-  type: vmess
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  ws-opts:
-    headers:
-      Host: guanwang.awsno.com
-    path: /hls/cctv5phd.m3u8
-  x-toolall-mihomo: true
 - alterId: 0
   cipher: auto
   name: '防范境外势力渗透 #11'
@@ -276,18 +127,14 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #5'
-  network: ws
-  password: '123456'
-  port: 2096
-  server: 104.18.35.86
+- name: '🇩🇪[www.v2nodes.com] trojan-DE-... #2'
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
   skip-cert-verify: true
-  sni: 321dfbc6.uir-9i6.pages.dev
+  sni: hk.catxstar.com
   type: trojan
-  ws-opts:
-    headers:
-      Host: 321dfbc6.uir-9i6.pages.dev
-    path: /
+  udp: true
 - alpn:
   - http/1.1
   name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
@@ -323,13 +170,15 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇯🇵[www.v2nodes.com] trojan-JP-... #2'
-  password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+- name: '日本|@ripaojiedian #2'
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
   port: 27160
   server: f01.fzvip1.com
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+  udp: true
 - name: '🇰🇷[www.v2nodes.com] trojan-KR-... #2'
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27190
@@ -356,6 +205,27 @@ proxies:
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- name: '新加坡|@ripaojiedian #2'
+  network: tcp
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  port: 27200
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #5'
+  network: ws
+  password: '123456'
+  port: 2096
+  server: 104.18.35.86
+  skip-cert-verify: true
+  sni: 321dfbc6.uir-9i6.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 321dfbc6.uir-9i6.pages.dev
+    path: /
 - name: '🇹🇼[www.v2nodes.com] trojan-TW-... #2'
   password: 13ad57a3-0db2-417d-9da3-85c6842c2534
   port: 27150
@@ -393,22 +263,120 @@ proxies:
   sni: fl.global-cdn.org
   type: trojan
   udp: true
+- name: '🇮🇩 印尼 | IDN #1 #2'
+  password: da2ba9e8-dccd-44a5-ac80-dacbe128609c
+  port: 11000
+  server: op.bcv1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- name: '🇵🇭 菲律宾 | PHL #1 #2'
+  password: 38208e6f-9957-403d-a363-ab64e9664262
+  port: 11000
+  server: op.bcv1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
+- alpn:
+  - h2
+  - http/1.1
+  name: '🇺🇸 美国 | USA 10 #2'
+  password: rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n
+  port: 9443
+  server: nl42.x8lab.org
+  skip-cert-verify: true
+  sni: patch.8ipgames.net
+  type: trojan
+  udp: true
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: '🇺🇸 美国 | USA #15 #2'
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- name: '🇺🇸 美国 | USA #9 #2'
+  password: rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n
+  port: 9443
+  server: nl42.x8lab.org
+  skip-cert-verify: true
+  sni: patch.8ipgames.net
+  type: trojan
+- name: 🇭🇰 香港2|@ripaojiedian
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27120
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
-  name: '🇭🇰 香港 | HKG #2 #1'
-  network: ws
-  port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  name: 🇸🇬 新加坡|@ripaojiedian
+  port: 11371
+  server: 178.83.114.96
+  servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  ws-opts:
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡2|@ripaojiedian
+  port: 1270
+  server: 178.83.114.62
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇭🇰 香港3|@ripaojiedian #1'
+  port: 11371
+  server: 151.247.44.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰 香港1|@ripaojiedian
+  port: 1270
+  server: 151.247.44.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇰🇷 韩国2|@ripaojiedian
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  port: 27190
+  server: f01.fzvip1.com
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇯🇵JP-45.76.202.45-072
