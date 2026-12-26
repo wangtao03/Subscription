@@ -249,28 +249,28 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
-- name: '🇦🇪[www.v2nodes.com] trojan-AE-... #2'
+- name: '🇦🇪[www.v2nodes.com] trojan-AE-... #1'
   password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇦🇺[www.v2nodes.com] trojan-AU-... #2'
+- name: '🇦🇺[www.v2nodes.com] trojan-AU-... #1'
   password: e9e6f86b-d4fe-4f3a-9d4a-d2cf7e0febc1
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇧🇪[www.v2nodes.com] trojan-BE-... #2'
+- name: '🇧🇪[www.v2nodes.com] trojan-BE-... #1'
   password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+- name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -282,14 +282,24 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: '🇪🇸[www.v2nodes.com] trojan-ES-... #2'
+- name: 'JP_speednode_0047 #3'
+  network: tcp
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  servername: hk.catxstar.com
+  skip-cert-verify: true
+  tls: true
+  type: trojan
+  udp: true
+- name: '🇪🇸[www.v2nodes.com] trojan-ES-... #1'
   password: 64b75894-2dce-489d-8ccf-bf32eb5c1225
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇫🇷[www.v2nodes.com] trojan-FR-... #4'
+- name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
   port: 55619
   server: 152.175.12.244
@@ -298,7 +308,7 @@ proxies:
   type: trojan
 - alpn:
   - http/1.1
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #5'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   network: ws
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   port: 2053
@@ -310,55 +320,55 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: '🇬🇧[www.v2nodes.com] trojan-GB-... #2'
+- name: '🇬🇧[www.v2nodes.com] trojan-GB-... #1'
   password: e2f2d48f-de70-4854-a877-61accde2ede8
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇮🇹[www.v2nodes.com] trojan-IT-... #2'
+- name: '🇮🇹[www.v2nodes.com] trojan-IT-... #1'
   password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇸🇪[www.v2nodes.com] trojan-SE-... #2'
-  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: '🏳[www.v2nodes.com] trojan- #2'
+- name: 🏳[www.v2nodes.com] trojan-
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: '🇳🇴[www.v2nodes.com] trojan-NO-... #2'
+- name: '🇳🇴[www.v2nodes.com] trojan-NO-... #1'
   password: 4e9ba37c-f557-4f30-9603-7be27810b617
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇵🇱[www.v2nodes.com] trojan-PL-... #2'
+- name: '🇵🇱[www.v2nodes.com] trojan-PL-... #1'
   password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇹🇷[www.v2nodes.com] trojan-TR-... #2'
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
+- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇿🇦[www.v2nodes.com] trojan-ZA-... #2'
-  password: 02bc16fa-86f3-4f12-8d83-132264bfd20d
+- name: '🇸🇪[www.v2nodes.com] trojan-SE-... #1'
+  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: '🇹🇷[www.v2nodes.com] trojan-TR-... #1'
+  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
@@ -416,29 +426,17 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: GB_speednode_0025
+  name: 🇺🇸US_1|3.0MB/s
   port: 1270
-  server: 82.153.62.44
+  server: 38.86.135.39
   servername: xmfhlpy.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   tls: true
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: IR_speednode_0036
-  port: 1270
-  server: 151.244.213.26
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇧🇷 巴西 | BRA 11 #1'
+  name: '🇧🇷 巴西 | BRA 9 #1'
   port: 11371
   server: 151.244.213.33
   servername: xmfhlpy.com
@@ -482,11 +480,22 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU 3 #2'
+  name: 🇩🇪DE_1|1.3MB/s
   port: 1270
   server: 64.204.147.251
   servername: xmfhlpy.com
   skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: GB_speednode_0025
+  port: 1270
+  server: 82.153.62.44
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
@@ -504,47 +513,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA 5 #1'
-  port: 1270
-  server: 38.86.135.39
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA 7 #1'
-  port: 55590
-  server: hs.tkgcloud.cn
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 0ce793cc-4078-4518-960a-892130488fd0
-- alterId: 0
-  cipher: auto
   name: '🇦🇪 阿联酋 | ARE #1 #2'
-  network: tcp
-  port: 11371
-  server: 151.244.213.24
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇧🇷 巴西 | BRA #2 #2'
-  network: tcp
-  port: 11371
-  server: 151.244.213.42
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇧🇷 巴西 | BRA #4 #2'
   network: tcp
   port: 11371
   server: 151.244.213.51
@@ -553,34 +522,73 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇧🇷 巴西 | BRA #5 #2'
+  name: '🇧🇷 巴西 | BRA #9 #1'
   network: tcp
-  port: 1270
-  server: 151.244.213.26
+  port: 11371
+  server: 151.244.213.33
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇧🇷 巴西 | BRA #6 #2'
+  name: '🇧🇷 巴西 | BRA #10 #1'
   network: tcp
-  port: 1270
-  server: 151.244.213.62
+  port: 11371
+  server: 151.244.213.42
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇧🇷 巴西 | BRA #8 #2'
+  name: '🇧🇷 巴西 | BRA #11 #1'
+  network: tcp
+  port: 1270
+  server: 151.244.213.53
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇷BR_5|1.7MB/s
   network: tcp
   port: 11371
   server: 151.244.213.60
+  servername: xmfhlpy.com
+  skip-cert-verify: false
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇧🇷BR_4|1.2MB/s
+  network: tcp
+  port: '1270'
+  server: 151.244.213.62
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: '0'
+  cipher: auto
+  name: 🇩🇪DE_8|2.9MB/s
+  network: tcp
+  port: 1270
+  server: 64.204.147.161
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #3 #2'
+  name: '🇩🇪 德国 | DEU #4 #2'
   network: tcp
   port: 1270
   server: 64.204.147.251
@@ -589,25 +597,7 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #8 #2'
-  network: tcp
-  port: 1270
-  server: 64.204.147.89
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #9 #2'
-  network: tcp
-  port: 1270
-  server: 64.204.147.161
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #12 #2'
+  name: '🇩🇪 德国 | DEU #5 #1'
   network: tcp
   port: 1270
   server: 64.204.147.53
@@ -616,7 +606,29 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇩🇪 德国 | DEU #17 #2'
+  name: '🇩🇪 德国 | DEU #6 #2'
+  network: tcp
+  port: 11371
+  server: 64.204.147.69
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: '0'
+  cipher: auto
+  name: 🇩🇪DE_7|3.1MB/s
+  network: tcp
+  port: '1270'
+  server: 64.204.147.89
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: '🇩🇪 德国 | DEU #8 #2'
   network: tcp
   port: 1270
   server: 82.153.62.44
@@ -643,22 +655,70 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #7 #2'
+  name: '🇺🇸 美国 | USA #5 #1'
+  network: tcp
+  port: 1270
+  server: 38.86.135.39
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇿🇦[www.v2nodes.com] trojan-ZA-...
+  password: 02bc16fa-86f3-4f12-8d83-132264bfd20d
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- alterId: 0
+  cipher: auto
+  name: IR_speednode_0036
+  port: 1270
+  server: 151.244.213.26
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 7
+  port: 55590
+  server: hs.tkgcloud.cn
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0ce793cc-4078-4518-960a-892130488fd0
+- alterId: 0
+  cipher: auto
+  name: '🇦🇪 阿联酋 | ARE #1 #1'
+  network: tcp
+  port: 11371
+  server: 151.244.213.24
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇧🇷 巴西 | BRA #5'
+  network: tcp
+  port: 1270
+  server: 151.244.213.26
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇺🇸 美国 | USA #7'
   network: tcp
   port: 55590
   server: hs.tkgcloud.cn
   tls: false
   type: vmess
   uuid: 0ce793cc-4078-4518-960a-892130488fd0
-- name: 'JP_speednode_0047 #3'
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  port: 20003
-  server: sclass-c2.catcat321.com
-  servername: hk.catxstar.com
-  skip-cert-verify: true
-  tls: true
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
   name: 🇯🇵JP-45.76.202.45-072
