@@ -1,4 +1,4 @@
-# Update: 2026-12-31 23:56
+# Update: 2027-01-01 05:41
 allow-lan: true
 dns:
   enable: true
@@ -18,20 +18,12 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
-- name: xx|14f5|puddincat07@Telegram
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  port: 20028
-  server: sclass-b1.catcat321.com
-  skip-cert-verify: true
-  sni: hk.catxstar.com
-  type: trojan
-  udp: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 50
-  name: 🇺🇸 美国 | USA 3
+  name: 🇺🇸US_1|1.2MB/s
   port: 25673
   protocol: udp
   server: 137.175.82.41
@@ -74,7 +66,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_4ba8c1...
+  name: 🇺🇸US_38|1.4MB/s
   password: dongtaiwang.com
   port: 25672
   server: 137.175.82.41
@@ -116,7 +108,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: D🔴🇺🇸hos[🤖💬🔮🎵]_dokng.com_1db8b9...
+  name: 🇺🇸US_39|1.2MB/s
   password: dongtaiwang.com
   port: 25673
   server: 137.175.82.41
@@ -145,7 +137,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '100'
-  name: A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_79d4e0...
+  name: 🇺🇸US_40|1.2MB/s
   port: 35678
   protocol: udp
   server: 204.202.24.20
@@ -170,7 +162,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '100'
-  name: A🟢🇺🇸res[🤖💬🔮🧩]_dokng.com_0e08af...
+  name: 🇺🇸US_41|1.5MB/s
   password: dongtaiwang.com
   port: 35678
   server: 204.202.24.20
@@ -211,20 +203,6 @@ proxies:
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 20
-  name: 🇺🇸 美国 | USA 2
-  port: 35678
-  protocol: udp
-  server: 204.202.24.21
-  skip-cert-verify: true
-  type: hysteria
-  udp: true
-  up: 20
-  x-toolall-mihomo: true
 - name: U⚪🏳️ukn[🤖💬🧩🎵]_dokng.com_6c9d6e...
   network: ws
   port: 443
@@ -256,7 +234,7 @@ proxies:
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA 6
+  name: 🇺🇸US_2|1.3MB/s
   port: 25672
   protocol: udp
   server: 137.175.82.43
@@ -318,7 +296,7 @@ proxies:
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇫🇷 法国 | FRA 3
+  name: 🇫🇷FR_1|2.4MB/s
   port: 24667
   protocol: udp
   server: 62.210.70.191
@@ -374,7 +352,7 @@ proxies:
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA 13
+  name: 🇺🇸US_4|1.1MB/s
   port: 25671
   protocol: udp
   server: 137.175.82.41
@@ -387,7 +365,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_73ef66...
+  name: 🇺🇸US_47|1.3MB/s
   password: dongtaiwang.com
   port: 45678
   server: 137.175.82.41
@@ -402,7 +380,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '20'
-  name: 🇺🇸US_14|1.2MB/s
+  name: 🇺🇸US_7|1.2MB/s
   port: 35678
   server: 204.202.24.22
   skip-cert-verify: true
@@ -437,7 +415,7 @@ proxies:
   x-toolall-mihomo: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: 🇳🇱 荷兰 | NLD 5
+  name: 🇳🇱NL_1|3.5MB/s
   network: tcp
   packet-encoding: xudp
   port: 52014
@@ -510,7 +488,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: 55 Mbps
-  name: 'https://a*******9.com #2'
+  name: 🇫🇷FR_2|1.2MB/s
   port: 33221
   protocol: udp
   server: 62.210.70.191
@@ -580,7 +558,7 @@ proxies:
   - h3
   auth-str: dongtaiwang.com
   down: '55'
-  name: D🔴🇫🇷hos[🤖💬🔮🧩]_dokng.com_b6b968...
+  name: 🇫🇷FR_5|1.3MB/s
   password: dongtaiwang.com
   port: 33221
   server: 62.210.70.191
@@ -734,10 +712,24 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- name: 🏳[www.v2nodes.com] trojan-
+- name: 🇲🇾[www.v2nodes.com] trojan-MY-...
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
+  type: trojan
+- name: '🇳🇴[www.v2nodes.com] trojan-NO-... #1'
+  password: 4e9ba37c-f557-4f30-9603-7be27810b617
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: '🇷🇺[www.v2nodes.com] trojan-RU-... #1'
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
   type: trojan
 - name: '🇹🇼 台湾2|@ripaojiedian #3'
   network: ws
@@ -1729,7 +1721,7 @@ proxies:
   auth-str: dongtaiwang.com
   auth_str: dongtaiwang.com
   down: 55
-  name: 🇺🇸 美国 | USA 11
+  name: 🇺🇸US_3|1.2MB/s
   port: 20022
   protocol: udp
   server: 137.175.82.44
@@ -1988,7 +1980,7 @@ proxies:
     host: e60833x.nl7.h1clayd.click
     mode: auto
     path: /d20896a4ce30
-- name: 🇳🇱 荷兰 | NLD 7
+- name: 🇳🇱NL_2|1.2MB/s
   network: xhttp
   port: 443
   reality-opts:
@@ -2133,20 +2125,40 @@ proxies:
   tls: true
   type: vless
   uuid: 1a17b19d-4896-4531-af79-6e91d8ef8228
-- name: 🇳🇴[www.v2nodes.com] trojan-NO-...
-  password: 4e9ba37c-f557-4f30-9603-7be27810b617
+- name: 🇦🇪[www.v2nodes.com] trojan-AE-...
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: 🇷🇺[www.v2nodes.com] trojan-RU-...
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+- name: 🇧🇪[www.v2nodes.com] trojan-BE-...
+  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
+- alterId: 1
+  cipher: auto
+  name: '🇯🇵JP_3|3.8MB/s #1'
+  port: 444
+  server: 7gqt4-g01.jp04-3771-vm0.entry.fr0307a.art
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
+- alterId: 1
+  cipher: auto
+  name: '🇯🇵JP_4|4.8MB/s #1'
+  port: 21581
+  server: 01eb6-g01.jp03-7d22-vm0.entry.fr0307a.art
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
 - name: 🇺🇸 美国|@ripaojiedian
   network: ws
   port: 443
@@ -2467,6 +2479,130 @@ proxies:
       Host: firefly-free-nodes.pages.dev
     path: /
     v2ray-http-upgrade: false
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇷🇺RU_1|1.8MB/s
+  network: xhttp
+  port: '8444'
+  server: 185.126.66.103
+  servername: ru-366-72e2.tunel-to-russia.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
+  xhttp-opts:
+    host: ru-366-72e2.tunel-to-russia.site
+    mode: auto
+    path: /xh
+  xudp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇳🇱NL_12|2.8MB/s
+  network: tcp
+  port: '52014'
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: 'd4b7e8c1a9f2b3e5'
+  server: 95.155.131.115
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- alpn:
+  - h3
+  name: 🇬🇧GB_1|2.4MB/s
+  network: xhttp
+  port: '443'
+  server: 18.239.83.25
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  name: 🇬🇧GB_2|2.4MB/s
+  network: xhttp
+  port: '443'
+  server: 18.239.83.49
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- alpn:
+  - h3
+  name: 🇬🇧GB_3|2.1MB/s
+  network: xhttp
+  port: '443'
+  server: 18.239.83.34
+  servername: uk.marzex-special.sbs
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3021ba56-3ed4-40b4-93a1-d5f4cee3d119
+  xhttp-opts:
+    host: uk.marzex-special.sbs
+    mode: packet-up
+    path: /
+  xudp: true
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  encryption: none
+  name: 🇩🇪DE_4|4.4MB/s
+  network: xhttp
+  port: '443'
+  server: c1f801b9.rasterparcel.tech
+  servername: c1f801b9.rasterparcel.tech
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0ced2225-8810-4154-893b-9089368af67d
+  xhttp-opts:
+    mode: auto
+    path: /conv4/stream/d34366ecdd31367d0fc76955c6b8d77c
+    reuse-settings:
+      h-keep-alive-period: 0
+      h-max-request-times: 600-900
+      h-max-reusable-secs: 1800-3000
+      max-connections: '1'
+    x-padding-bytes: 100-1000
+  xudp: true
+- encryption: none
+  name: 🇵🇱PL_1|1.1MB/s
+  network: xhttp
+  port: '443'
+  reality-opts:
+    public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
+    short-id: '466cbc3ae8aac71c'
+  server: 82.41.162.26
+  servername: 19636dx.pl15.hollins.pics
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
+  xhttp-opts:
+    host: 19636dx.pl15.hollins.pics
+    mode: auto
+    path: /b8781628721c
+  xudp: true
 - flow: xtls-rprx-vision
   fp: chrome
   name: '[VLESS] GB VLESS-01 | free-nod...'
