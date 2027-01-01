@@ -1,4 +1,4 @@
-# Update: 2027-01-01 05:41
+# Update: 2027-01-01 12:58
 allow-lan: true
 dns:
   enable: true
@@ -18,6 +18,14 @@ log-level: warning
 mixed-port: 7890
 mode: rule
 proxies:
+- name: xx|14f5|puddincat07@Telegram
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  port: 20028
+  server: sclass-b1.catcat321.com
+  skip-cert-verify: true
+  sni: hk.catxstar.com
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   country: 🇳🇿NZ
@@ -123,6 +131,20 @@ proxies:
   tls: false
   type: vmess
   uuid: 88888888-8888-8888-8888-888888888888
+- name: '🇦🇪[www.v2nodes.com] trojan-AE-... #2'
+  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
+- name: '🇧🇪[www.v2nodes.com] trojan-BE-... #2'
+  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
+  port: 55619
+  server: 152.175.12.244
+  skip-cert-verify: true
+  sni: www.biliimg.com
+  type: trojan
 - name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
@@ -154,21 +176,21 @@ proxies:
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: '🇳🇴[www.v2nodes.com] trojan-NO-... #1'
+- name: '🇳🇴[www.v2nodes.com] trojan-NO-... #2'
   password: 4e9ba37c-f557-4f30-9603-7be27810b617
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇷🇺[www.v2nodes.com] trojan-RU-... #1'
+- name: '🇷🇺[www.v2nodes.com] trojan-RU-... #2'
   password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
   port: 55619
   server: 152.175.12.244
   skip-cert-verify: true
   sni: www.biliimg.com
   type: trojan
-- name: '🇹🇼 台湾2|@ripaojiedian #3'
+- name: '🇹🇼 台湾2|@ripaojiedian #2'
   network: ws
   password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
   port: 443
@@ -284,20 +306,6 @@ proxies:
   skip-cert-verify: true
   type: trojan
   udp: true
-- name: 🇦🇪[www.v2nodes.com] trojan-AE-...
-  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
-- name: 🇧🇪[www.v2nodes.com] trojan-BE-...
-  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
-  type: trojan
 - alterId: 1
   cipher: auto
   name: '🇯🇵JP_3|3.8MB/s #1'
@@ -318,62 +326,258 @@ proxies:
   type: vmess
   udp: true
   uuid: 7a6cb59b-fbcd-3f50-b5f2-a2534326c4c8
+- alterId: 0
+  cipher: auto
+  name: 🇪🇸 西班牙 | ESP
+  port: 1270
+  server: 151.247.78.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: ProxyPool | 🇫🇷 法国 | FRA
+  port: 1270
+  server: 38.109.228.106
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇫🇷 法国 | FRA 2
+  port: 1270
+  server: 79.127.134.243
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇸🇬 新加坡 | SGP
+  network: ws
+  port: 8443
+  server: sg2.spread-dev.com
+  servername: sg2.spread-dev.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: aaaf53ab-27da-4957-b136-ccf2414db0a4
+  ws-opts:
+    headers:
+      Host: sg2.spread-dev.com
+    path: /a596c1dbbd730/
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 8
+  network: ws
+  port: 443
+  server: 104.18.86.131
+  servername: rn.cc1209.sryze.cc
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 083b5b45-8313-4a64-a84c-8630a2be8cc6
+  ws-opts:
+    headers:
+      Host: rn.cc1209.sryze.cc
+    path: /vmess-argo
+- alterId: 0
+  cipher: auto
+  name: ProxyPool | 🇺🇸 美国 | USA 11
+  port: 1270
+  server: 38.91.100.217
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: ProxyPool | 🇺🇸 美国 | USA 13
+  network: ws
+  port: 443
+  server: 35.78.243.103
+  servername: rn.cc1209.sryze.cc
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 083b5b45-8313-4a64-a84c-8630a2be8cc6
+  ws-opts:
+    headers:
+      Host: rn.cc1209.sryze.cc
+    path: /vmess-argo
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 15
+  port: 11371
+  server: 45.43.192.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国 | USA 20
+  network: ws
+  port: 443
+  server: 104.19.60.16
+  servername: rn.cc1209.sryze.cc
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 083b5b45-8313-4a64-a84c-8630a2be8cc6
+  ws-opts:
+    headers:
+      Host: rn.cc1209.sryze.cc
+    path: /vmess-argo
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸 美国5|@ripaojiedian
+  network: ws
+  port: 443
+  server: 172.67.190.164
+  servername: guanwang.awsno.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  ws-opts:
+    headers:
+      Host: guanwang.awsno.com
+    path: /hls/cctv5phd.m3u8
+- name: 🇩🇪DE_1|2.7MB/s
+  network: ws
+  password: 0c075281-23c1-4e73-b52f-86e6991a537c
+  port: '8443'
+  server: 171.22.114.64
+  skip-cert-verify: false
+  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+- alterId: 0
+  cipher: auto
+  name: 🇳🇱NL_5|1.2MB/s
+  network: tcp
+  port: 11371
+  server: 95.155.131.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- name: 🇺🇸US_27|4.0MB/s
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  port: '443'
+  server: 216.167.38.175
+  skip-cert-verify: false
+  sni: 216-167-38-175.sslip.io
+  type: trojan
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '[SS] GB SS-01 | free-nodes'
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: '[Vmess] GB VMESS-02 | free-nod...'
+  network: ws
+  port: 10086
+  server: 120.48.133.162
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 44e4b174-fc3d-44da-94c5-4ef12ddedd33
+  ws-opts:
+    headers:
+      Host: ''
+    path: /
 - cipher: aes-256-gcm
-  name: '[SS] DE SS-04 | free-nodes'
+  name: '[SS] DE SS-06 | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
 - cipher: aes-256-gcm
-  name: '[SS] DE SS-05 | free-nodes'
+  name: '[SS] DE SS-07 | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
   type: ss
 - cipher: aes-256-gcm
-  name: '[SS] DE SS-06 | free-nodes'
+  name: '[SS] DE SS-08 | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
   type: ss
 - cipher: aes-256-gcm
-  name: '[SS] DE SS-07 | free-nodes'
+  name: '[SS] DE SS-09 | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
   type: ss
 - cipher: aes-256-gcm
-  name: '[SS] DE SS-08 | free-nodes'
+  name: '[SS] DE SS-10 | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   type: ss
 - cipher: aes-256-gcm
-  name: '[SS] DE SS-09 | free-nodes'
+  name: '[SS] DE SS-11 | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
   type: ss
 - cipher: aes-256-gcm
-  name: '[SS] DE SS-10 | free-nodes'
+  name: '[SS] DE SS-12 | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
   type: ss
 - cipher: aes-256-gcm
-  name: '[SS] DE SS-11 | free-nodes'
+  name: '[SS] DE SS-13 | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
   type: ss
 - cipher: aes-256-gcm
-  name: '[SS] DE SS-12 | free-nodes'
+  name: '[SS] DE SS-14 | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
   type: ss
 - cipher: aes-256-gcm
-  name: '[SS] DE SS-13 | free-nodes'
+  name: '[SS] DE SS-15 | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
